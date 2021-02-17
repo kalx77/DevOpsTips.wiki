@@ -1,3 +1,3 @@
 Ansible tips  
 
-[Conditionals]
+[Conditionals](Conditionals)
